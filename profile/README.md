@@ -6,12 +6,12 @@ We build practical software and automation tools that simplify everyday workflow
 
 | Product | What it does | Links |
 | --- | --- | --- |
-| **Broma** | Browser automation for Windows. Manage browser profiles, build visual workflows with drag-and-drop or an AI agent, and run them across profiles. | [Website](https://bromaapp.com) · [Downloads and release notes](https://github.com/supsquad/broma-release) |
-| **Phoma** | Android automation from your Windows desktop. Control devices, inspect layouts, and build visual automation workflows. | [Website](https://phomaapp.com) · [Downloads and release notes](https://github.com/supsquad/phoma-release) |
+| **Broma** | Browser automation for Windows. Manage browser profiles, build visual workflows with drag-and-drop or an AI agent, and run them across profiles. | [Website](https://bromaapp.com) · [GitHub](https://github.com/bromaapp) · [Downloads and release notes](https://github.com/bromaapp/broma-release) |
+| **Phoma** | Android automation from your Windows desktop. Control devices, inspect layouts, and build visual automation workflows. | [Website](https://phomaapp.com) · [GitHub](https://github.com/phomaapp) · [Downloads and release notes](https://github.com/phomaapp/phoma-release) |
 
 ## Downloads and updates
 
-Find installers and release notes on each product website or in its release repository. Beta builds are marked as pre-releases.
+Each product has its own GitHub organization. Find installers and release notes on each product website or in the release repository of its organization. Beta builds are marked as pre-releases.
 
 ## Get in touch
 
